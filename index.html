@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JS Events Assignment</title>
+    <style>
+        #imageBox {
+            width: 300px;
+            height: 200px;
+            border: 2px solid blue;
+            box-shadow: 2px 2px 5px gray;
+            margin-top: 20px;
+            text-align: center;
+            cursor: pointer;
+        }
+        #imageBox img {
+            max-width: 100%;
+            height: auto;
+        }
+    </style>
+</head>
+<body>
+
+<h3>1. More / Less Text</h3>
+<p id="text">Pakistan is a</p>
+<button onclick="showMore()">More</button>
+<button onclick="showLess()">Less</button>
+
+<hr>
+
+<h3>2. Form Validation</h3>
+<form onsubmit="return checkForm()">
+    Name: <input type="text" id="name"><br><br>
+    Email: <input type="email" id="email"><br><br>
+    <button type="submit">Submit</button>
+</form>
+
+<hr>
+
+<h3>3. Surprise Image</h3>
+<div id="imageBox" onclick="showImage()" onmouseover="showImage()" onmouseout="hideImage()"></div>
+<button onclick="showImage()">Show Image</button>
+
+<script src="index.js"></script>
+
+</body>
+</html>
